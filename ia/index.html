@@ -100,9 +100,6 @@ section{padding-block:clamp(56px,8vw,96px)}
 }
 /* Botões do topo lado a lado (quebram para baixo só em telas estreitas) */
 .hero .ctas .btn{font-size:.94rem;padding:15px 18px;white-space:nowrap}
-/* Botão amarelo em duas linhas: o complemento "(Professor e Agente Incluídos)" fica abaixo, menor. */
-.hero .ctas .btn-primary{flex-direction:column;gap:1px;line-height:1.25;padding-block:9px}
-.hero .ctas .btn-primary small{font-size:.82em;font-weight:600;white-space:normal;text-align:center}
 .hero .fine{font-size:.95rem;color:var(--muted)}
 .stats{display:flex;flex-wrap:wrap;gap:10px 26px;border-top:1px solid var(--line);padding-top:20px;font-variant-numeric:tabular-nums}
 .stats div{display:grid}
@@ -331,6 +328,25 @@ a.more,.feat a{font-family:var(--f-display);font-weight:700;font-size:.95rem;col
 .hero .modes-mini div{align-content:start}
 .hero .modes-mini .extra{display:block;margin-top:.8em}
 .hero .modes-mini{grid-template-columns:1.14fr .86fr}
+/* Topo como na Home, no computador: "Veja como funciona a IA" fica abaixo da caixa do modo AGENTE e completa a
+   altura da caixa do modo PROFESSOR; o botão amarelo vem em uma linha, na largura das duas caixas.
+   Em coluna estreita (celular), vale o arranjo anterior: botão amarelo em duas linhas e o outro botão abaixo do preço. */
+.hero .modes-mini{grid-template-rows:1fr auto}
+.hero .modes-mini>div:first-child{grid-row:1 / span 2}
+.hero .modes-mini .btn{grid-column:2;grid-row:2;font-size:.94rem;padding:15px 10px;white-space:nowrap}
+.hero .ctas{grid-template-columns:1fr;grid-template-areas:"p" "f" "a"}
+.hero .ctas .btn-ghost{display:none}
+.hero .ctas .btn-primary{gap:.35em}
+.hero .ctas .btn-primary small{font-size:1em;font-weight:inherit;white-space:nowrap}
+@container (max-width:529px){
+  .hero .modes-mini{grid-template-rows:none}
+  .hero .modes-mini>div:first-child{grid-row:auto}
+  .hero .modes-mini .btn{display:none}
+  .hero .ctas{grid-template-columns:auto;grid-template-areas:"p" "f" "g" "a"}
+  .hero .ctas .btn-ghost{display:inline-flex}
+  .hero .ctas .btn-primary{flex-direction:column;gap:1px;line-height:1.25;padding-block:9px}
+  .hero .ctas .btn-primary small{font-size:.82em;font-weight:600;white-space:normal;text-align:center}
+}
 @media (max-width:420px){.hero .modes-mini{grid-template-columns:1fr}}
 @media (max-width:420px){.hero .modes-mini{grid-template-columns:1fr}}
 
@@ -523,6 +539,7 @@ a.more,.feat a{font-family:var(--f-display);font-weight:700;font-size:.95rem;col
       <div class="modes-mini" aria-label="Os dois modos do Smart">
         <div><b>MODO PROFESSOR</b><span>O Smart conduz: cada etapa da pesquisa, explicada passo a passo.<span class="extra">13 videoaulas, 435 slides, 22 exemplos e 2 minicursos (Estatística e Análise de Conteúdo).<br>Acesso ilimitado por 2 anos.</span></span></div>
         <div class="ag"><b>MODO AGENTE <i style="font-style:normal;font-weight:500;letter-spacing:0;text-transform:none">(IA do Smart)</i></b><span>Você conduz: faça perguntas, interaja e receba avaliações.<span class="extra">120 perguntas incluídas.</span></span></div>
+        <a class="btn btn-ghost" href="#modos">Veja como funciona a IA</a>
       </div>
       <div class="ctas">
         <a class="btn btn-primary" href="https://www.smarttcc.com.br/plans-pricing">Comece agora: 6x de R$ 26,50 <small>(Professor e Agente Incluídos)</small></a>
