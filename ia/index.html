@@ -100,6 +100,9 @@ section{padding-block:clamp(56px,8vw,96px)}
 }
 /* Botões do topo lado a lado (quebram para baixo só em telas estreitas) */
 .hero .ctas .btn{font-size:.94rem;padding:15px 18px;white-space:nowrap}
+/* Botão amarelo em duas linhas: o complemento "(Professor e Agente Incluídos)" fica abaixo, menor. */
+.hero .ctas .btn-primary{flex-direction:column;gap:1px;line-height:1.25;padding-block:9px}
+.hero .ctas .btn-primary small{font-size:.82em;font-weight:600;white-space:normal;text-align:center}
 .hero .fine{font-size:.95rem;color:var(--muted)}
 .stats{display:flex;flex-wrap:wrap;gap:10px 26px;border-top:1px solid var(--line);padding-top:20px;font-variant-numeric:tabular-nums}
 .stats div{display:grid}
@@ -522,9 +525,9 @@ a.more,.feat a{font-family:var(--f-display);font-weight:700;font-size:.95rem;col
         <div class="ag"><b>MODO AGENTE <i style="font-style:normal;font-weight:500;letter-spacing:0;text-transform:none">(IA do Smart)</i></b><span>Você conduz: faça perguntas, interaja e receba avaliações.<span class="extra">120 perguntas incluídas.</span></span></div>
       </div>
       <div class="ctas">
-        <a class="btn btn-primary" href="https://www.smarttcc.com.br/plans-pricing">Comece agora: 6x de R$ 26,50</a>
+        <a class="btn btn-primary" href="https://www.smarttcc.com.br/plans-pricing">Comece agora: 6x de R$ 26,50 <small>(Professor e Agente Incluídos)</small></a>
         <a class="btn btn-ghost" href="#modos">Veja como funciona a IA</a>
-        <p class="fine">Ou R$ 159 à vista - pagamento único para 2 anos de acesso<br>Modo PROFESSOR e modo AGENTE incluídos.<br>Garantia de 7 dias.</p>
+        <p class="fine">Ou R$ 159 à vista - pagamento único para 2 anos de acesso<br>Garantia de 7 dias.</p>
         <p class="autoria">É Orientador ou Coordenador? <a href="#ia-qualquer"><em>Veja como o Smart trata a autoria.</em></a></p>
       </div>
     </div>
@@ -613,7 +616,7 @@ a.more,.feat a{font-family:var(--f-display);font-weight:700;font-size:.95rem;col
     <div class="mode-cards">
       <div class="mode-col">
         <article class="mode-card">
-          <span class="tag">Incluído · ilimitado por 2 anos</span>
+          <span class="tag">Incluído - ilimitado por 2 anos</span>
           <div class="name"><small>MODO</small><b>PROFESSOR</b></div>
           <span class="who">o Smart conduz</span>
           <p>Entrega o conteúdo passo a passo e orienta cada etapa da pesquisa e da monografia, na ordem certa: do tema à banca.</p>
@@ -643,10 +646,10 @@ a.more,.feat a{font-family:var(--f-display);font-weight:700;font-size:.95rem;col
       </div>
       <div class="mode-col">
         <article class="mode-card special">
-          <span class="tag">CONTRATADO · R$ 39 por parecer</span>
+          <span class="tag">CONTRATADO - R$ 39 por parecer</span>
           <div class="name"><small>AGENTE ESPECIAL</small><b>PARECER</b></div>
           <span class="who">uma banca antes da banca</span>
-          <p>Análise detalhada e completa do seu projeto de pesquisa ou da sua monografia: normas acadêmicas e consistência metodológica de cada parte, com lacunas, contradições e sugestões de ajuste.</p>
+          <p>Análise detalhada e completa do seu projeto de pesquisa ou da sua monografia: normas acadêmicas e consistência metodológica de cada parte, com lacunas, contradições e sugestões de ajuste.<br>Disponível para alunos e não-alunos.</p>
         </article>
         <div class="btns">
           <a class="btn btn-ia" href="https://www.smarttcc.com.br/exemplo-de-parecer">Veja um Parecer de exemplo</a>
@@ -657,7 +660,7 @@ a.more,.feat a{font-family:var(--f-display);font-weight:700;font-size:.95rem;col
 
     <div class="links" aria-hidden="true"><span></span><span></span><span></span></div>
     <div class="base">
-      <div class="lbl"><b>Base de conhecimento Smart</b><small>O que o PROFESSOR ensina e o que o AGENTE consulta para responder.</small></div>
+      <div class="lbl"><b>Base de conhecimento Smart</b><small>Conteúdos de metodologia que o PROFESSOR ensina e que o AGENTE consulta para responder.</small></div>
       <ul>
         <li class="k">Método em 7 etapas</li>
         <li class="k">Pergunta Estruturada</li>
@@ -687,7 +690,7 @@ a.more,.feat a{font-family:var(--f-display);font-weight:700;font-size:.95rem;col
         <li><b>240</b><span>trabalhos técnicos desenvolvidos</span></li>
         <li><b>15+ anos</b><span>ensinando Metodologia de Pesquisa</span></li>
         <li><b>89</b><span>bancas examinadoras</span></li>
-        <li><b>60</b><span>pesquisas orientadas, 52 delas em mestrado e doutorado</span></li>
+        <li><b>60</b><span>pesquisas orientadas, 52 delas em mestrados e doutorado</span></li>
         <li><b>5.000+</b><span>alunos de graduação em Metodologia Científica</span></li>
       </ul>
       <p class="au-ia">Pesquisas recentes sobre IA:<br>✓ O uso do ChatGPT por estudantes do ensino superior (2023–2024)<br>✓ Avaliação do Plano Brasileiro de Inteligência Artificial (2026)</p>
@@ -748,7 +751,7 @@ a.more,.feat a{font-family:var(--f-display);font-weight:700;font-size:.95rem;col
       <article class="ag-card">
         <span class="ag-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.8 4.7 4.7 1.8-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8z"></path><path d="M19 15l.8 2.2 2.2.8-2.2.8L19 21l-.8-2.2-2.2-.8 2.2-.8z"></path></svg></span>
         <h3>Uso da IA dentro do modo PROFESSOR</h3>
-        <p>Em cada página de conteúdo, você aciona o botão USE A IA e acessa informações detalhadas sobre os custos e as funcionalidades das ferramentas de IA aplicáveis ao tópico, além de um prompt Claude-free pronto para uso.<br>Essa orientação do botão USE A IA faz parte do conteúdo do modo PROFESSOR e é independente do uso do modo AGENTE.</p>
+        <p>Em cada página de conteúdo, você aciona o botão APLICAR IA e acessa informações detalhadas sobre os custos e as funcionalidades das ferramentas de IA aplicáveis ao tópico, além de um prompt Claude-free pronto para uso.<br>Essa orientação do botão APLICAR IA faz parte do conteúdo do modo PROFESSOR e é independente do uso do modo AGENTE.</p>
       </article>
       <p class="fecho">Ou seja, com o Smart você pode realizar todo o curso de ponta a ponta no <span>modo PROFESSOR</span>. Quando quiser, pode acionar o <span>modo AGENTE</span> para estudar, dialogar e esclarecer pontos específicos. <span>O Smart é completo.</span></p>
     </div>
@@ -790,7 +793,7 @@ a.more,.feat a{font-family:var(--f-display);font-weight:700;font-size:.95rem;col
       <article class="ag-card extra">
         <span class="ag-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h7l4 4v14H7z"></path><path d="M14 3v4h4"></path><path d="M10 14l2 2 3.5-4"></path></svg></span>
         <h3>Agente PARECER <span class="tag">Adicional</span></h3>
-        <p>Este é um <strong>agente inteligente especial</strong>, contratado separadamente dos modos Professor e Agente, que já são incluídos no Smart.<br>Gera pareceres de alta qualidade, com uma avaliação completa do seu trabalho (artigo, projeto ou monografia) antes de submetê-lo a uma banca ou revista, identificando lacunas e sugerindo os ajustes necessários.</p>
+        <p>Este é um <strong>agente inteligente especial</strong>, contratado separadamente dos modos Professor e Agente, que já são incluídos no Smart.<br>Gera pareceres de alta qualidade, com uma avaliação metodológica completa do seu trabalho (artigo, projeto ou monografia) antes de submetê-lo a uma banca ou revista, identificando lacunas e sugerindo os ajustes necessários.</p>
       </article>
       <div class="ag-exemplos">
         <p class="ag-ex-titulo">Veja exemplos de perguntas ao modo AGENTE</p>
@@ -859,7 +862,7 @@ a.more,.feat a{font-family:var(--f-display);font-weight:700;font-size:.95rem;col
       <ul class="checks">
         <li><span>Fazer uma pesquisa do zero ou fazê-la avançar com rapidez e segurança, no passo a passo do modo PROFESSOR, que conduz cada etapa, com orientação de um Guia de IA em cada tópico <strong>(INCLUÍDO)</strong></span></li>
         <li><span>No modo AGENTE, dialogar livremente com a base de conhecimentos do Smart. 120 perguntas <strong>(INCLUÍDO)</strong></span></li>
-        <li><span>Obter parecer de revisão completo de artigo, projeto ou monografia <strong>(OPCIONAL)</strong></span></li>
+        <li><span>Obter parecer de revisão metodológica completa de artigo, projeto ou monografia <strong>(OPCIONAL)</strong></span></li>
         <li>Tirar dúvidas de método a qualquer hora (24 x 7)</li>
         <li>Ter seu trabalho avaliado antes da banca</li>
         <li>Conceber um projeto de pesquisa e uma metodologia sólidos</li>
@@ -875,7 +878,7 @@ a.more,.feat a{font-family:var(--f-display);font-weight:700;font-size:.95rem;col
       </div>
     </div>
     <div class="price">
-      <p class="eyebrow">Smart TCC com IA · 2 anos</p>
+      <p class="eyebrow">Smart TCC com IA - 2 anos</p>
       <div class="val"><small>6x de R$</small><b>26,50</b></div>
       <p class="inst">no cartão, ou <strong>R$ 159 à vista no PIX</strong>. Pagamento único.</p>
       <ul>
@@ -889,7 +892,7 @@ a.more,.feat a{font-family:var(--f-display);font-weight:700;font-size:.95rem;col
       <div class="secure-linhas">
         <p class="secure">Garantia de 7 dias</p>
         <p class="secure">Pagamento processado em ambiente seguro PCI DSS.</p>
-        <p class="secure"><a href="https://wa.me/5571981429155?text=Ol%C3%A1!%20Tenho%20uma%20d%C3%BAvida%20sobre%20o%20Smart%20TCC.">Dúvidas? Fale conosco.</a></p>
+        <p class="secure"><a href="https://wa.me/5571981429155?text=Ol%C3%A1!%20Tenho%20uma%20d%C3%BAvida%20sobre%20o%20Smart%20TCC.">Dúvidas: Fale conosco</a></p>
       </div>
     </div>
   </div>
@@ -944,7 +947,6 @@ a.more,.feat a{font-family:var(--f-display);font-weight:700;font-size:.95rem;col
         <p>Sim. No site do Smart, o Wix Pagamentos segue o padrão PCI DSS, o mais alto padrão internacional de segurança para pagamentos com cartão. Seus dados de cartão não ficam com o Smart.</p>
       </details>
     </div>
-    <p class="faq-more"><a href="https://www.smarttcc.com.br/faq" style="color:var(--brand-deep);font-weight:700">Ver todas as perguntas →</a></p>
   </div>
 </section>
 </main>
