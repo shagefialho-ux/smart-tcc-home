@@ -378,6 +378,7 @@ a.more,.feat a{font-family:var(--f-display);font-weight:700;font-size:.95rem;col
 .crit .meh::before{content:"~";font-weight:800;color:#9A3412}
 .crit .no::before{content:"✗";font-weight:800;color:#C2410C}
 .crit .no{font-weight:600}
+.crit.num{counter-reset:c} .crit.num li{counter-increment:c} .crit.num li::before{content:counter(c);font-weight:800;color:#0F6B6A}
 .where{font-family:var(--f-mono);font-size:.64rem;letter-spacing:.03em;text-transform:uppercase;color:#0F6B6A;border-top:1px dashed #D3E3E3;padding-top:6px}
 .chat .input{display:flex;justify-content:space-between;align-items:center;border-top:1px solid #D3E3E3;padding:9px 14px;color:#4C6470;font-size:.82rem;background:#FFFFFF;border-radius:0 0 15px 15px}
 .chat .input span:last-child{font-family:var(--f-mono);font-size:.7rem;background:#F7E834;color:#12283A;border-radius:6px;padding:2px 7px}
@@ -537,7 +538,7 @@ a.more,.feat a{font-family:var(--f-display);font-weight:700;font-size:.95rem;col
       <p class="lead">O Smart utiliza conteúdos próprios e exclusivos.<br>Criado pelo Prof. Sergio Fialho: pesquisador, doutor, especialista em TI, pós-graduando em Sistemas e Agentes Inteligentes na UFG (universidade federal líder em IA no Brasil).</p>
       <div class="modes-mini" aria-label="Os dois modos do Smart">
         <div><b>MODO PROFESSOR</b><span>O Smart conduz: cada etapa da pesquisa, explicada passo a passo.<span class="extra">13 videoaulas, 435 slides, 22 exemplos e 2 minicursos (Estatística e Análise de Conteúdo).<br>Acesso ilimitado por 2 anos.</span></span></div>
-        <div class="ag"><b>MODO AGENTE <i style="font-style:normal;font-weight:500;letter-spacing:0;text-transform:none">(IA do Smart)</i></b><span>Você conduz: faça perguntas, interaja e receba avaliações.<span class="extra">120 perguntas incluídas.</span></span></div>
+        <div class="ag"><b>MODO AGENTE <i style="font-style:normal;font-weight:500;letter-spacing:0;text-transform:none">(IA do Smart)</i></b><span>Você conduz: faça perguntas sobre Metodologia (critérios, passo a passo e formato de cada tópico).<span class="extra">120 perguntas incluídas.</span></span></div>
         <a class="btn btn-ghost" href="#modos">Veja como funciona a IA</a>
       </div>
       <div class="ctas">
@@ -570,14 +571,18 @@ a.more,.feat a{font-family:var(--f-display);font-weight:700;font-size:.95rem;col
         </div>
         <div class="sticky" aria-hidden="true">MODO AGENTE</div>
         <div class="msgs">
-          <p class="msg me">Avalie minha pergunta: “Quais fatores explicam a evasão nos cursos de licenciatura a distância no Brasil?”</p>
+          <p class="msg me">Quais são os 7 Critérios de Qualidade da Pergunta?</p>
           <div class="msg ai">
-            <span>Avaliei pelos 7 Critérios do Smart:</span>
-            <ul class="crit">
-              <li class="ok">Juízo de valor, caráter explicativo, predição, autenticidade</li>
-              <li class="meh">Clareza: “evasão” admite várias leituras; Exequibilidade: "Brasil" pode ser amplo demais</li>
-              <li class="no">Recorte temporal: falta indicar o período</li>
-            </ul>
+            <span>São os 7 Critérios de Qualidade do Smart:</span>
+            <ol class="crit num">
+              <li>Autenticidade</li>
+              <li>Clareza</li>
+              <li>Exequibilidade</li>
+              <li>Juízo de valor</li>
+              <li>Caráter explicativo</li>
+              <li>Predição excessiva</li>
+              <li>Recortes espacial e temporal</li>
+            </ol>
             <span class="where">Onde ver no Smart › Pergunta › Os 7 Critérios</span>
           </div>
         </div>
@@ -650,10 +655,10 @@ a.more,.feat a{font-family:var(--f-display);font-weight:700;font-size:.95rem;col
           <span class="tag">INCLUÍDO - COM 120 perguntas</span>
           <div class="name"><small>MODO</small><b>AGENTE</b></div>
           <span class="who">você conduz</span>
-          <p>Converse livremente com a IA do Smart: tire dúvidas, peça orientações sobre o seu trabalho e receba avaliações do tópico que você escreveu.</p>
+          <p>Converse com a IA do Smart: tire dúvidas e peça orientações sobre metodologia científica e formatação (ABNT).</p>
+          <p>Como brinde, você poderá avaliar alguns tópicos do seu trabalho: Tema, Pergunta, Objetivos e Resumo. Para outros tópicos, use o agente PARECER.</p>
           <ul>
             <li>Respostas a partir da base do Smart</li>
-            <li>Avaliação pelos critérios do método</li>
             <li>Créditos extras quando precisar</li>
           </ul>
         </article>
@@ -769,7 +774,7 @@ a.more,.feat a{font-family:var(--f-display);font-weight:700;font-size:.95rem;col
         <h3>Uso da IA dentro do modo PROFESSOR</h3>
         <p>Em cada página de conteúdo, você aciona o botão APLICAR IA e acessa informações detalhadas sobre os custos e as funcionalidades das ferramentas de IA aplicáveis ao tópico, além de um prompt Claude-free pronto para uso.<br>Essa orientação do botão APLICAR IA faz parte do conteúdo do modo PROFESSOR e é independente do uso do modo AGENTE.</p>
       </article>
-      <p class="fecho">Ou seja, com o Smart você pode realizar todo o curso de ponta a ponta no <span>modo PROFESSOR</span>. Quando quiser, pode acionar o <span>modo AGENTE</span> para estudar, dialogar e esclarecer pontos específicos. <span>O Smart é completo.</span></p>
+      <p class="fecho">Ou seja, com o Smart você pode realizar todo o curso de ponta a ponta no <span>modo PROFESSOR</span>. Quando quiser, pode acionar o <span>modo AGENTE</span> para estudar, dialogar e esclarecer pontos metodológicos específicos. <span>O Smart é completo.</span></p>
     </div>
   </div>
 </section>
@@ -786,7 +791,7 @@ a.more,.feat a{font-family:var(--f-display);font-weight:700;font-size:.95rem;col
       <div class="cmp-row" role="row"><span class="k" role="rowheader">De onde vêm as respostas</span><span class="gen" role="cell">De tudo o que o modelo leu no treino original, sem curadoria acadêmica e sem fonte segura.</span><span class="sm" role="cell">Da base do Smart, organizada por um especialista brasileiro em metodologia científica e na ABNT.</span></div>
       <div class="cmp-row" role="row"><span class="k" role="rowheader">O que utiliza</span><span class="gen" role="cell">A inteligência do LLM e os conteúdos genéricos de seu treinamento original.</span><span class="sm" role="cell">A inteligência do Claude e os conteúdos metodológicos exclusivamente desenvolvidos para o Smart.</span></div>
       <div class="cmp-row" role="row"><span class="k" role="rowheader">Como conferir</span><span class="gen" role="cell">Quase sempre não consegue indicar.</span><span class="sm" role="cell">Indica sempre o local exato do modo Professor onde verificar o conteúdo.</span></div>
-      <div class="cmp-row" role="row"><span class="k" role="rowheader">Autoria</span><span class="gen" role="cell">Escreve por você, se você pedir, possibilitando o risco do plágio e questionamento ético.</span><span class="sm" role="cell">Orienta, corrige, interage e avalia. Quem escreve é você.</span></div>
+      <div class="cmp-row" role="row"><span class="k" role="rowheader">Autoria</span><span class="gen" role="cell">Escreve por você, se você pedir, possibilitando o risco do plágio e questionamento ético.</span><span class="sm" role="cell">Orienta e explica qualquer tópico de metodologia. Quem escreve é você.</span></div>
     </div>
 
     <p class="eyebrow" style="margin:38px 0 14px">O modo AGENTE</p>
@@ -799,12 +804,12 @@ a.more,.feat a{font-family:var(--f-display);font-weight:700;font-size:.95rem;col
       <article class="ag-card">
         <span class="ag-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h9M3 12h6M3 18h9"></path><path d="M14 9l7 3.2-3 1.1-1.1 3z"></path></svg></span>
         <h3>Onde encontrar</h3>
-        <p>O modo AGENTE (a IA do Smart) é acessado pelo Menu do Smart ou pelo botão flutuante “Modo Agente” nas páginas de cada tópico do modo PROFESSOR.<br>Com o modo AGENTE, você utiliza a IA na prática.</p>
+        <p>O modo AGENTE (a IA do Smart) é acessado pelo Menu do Smart ou pelo botão flutuante “Modo Agente” nas páginas de cada tópico do modo PROFESSOR.<br>Com o modo AGENTE, você utiliza a IA na prática (IA do SMART, nosso Chat).</p>
       </article>
       <article class="ag-card">
         <span class="ag-ico num" aria-hidden="true">120</span>
         <h3>Perguntas incluídas</h3>
-        <p>Ao contratar o Smart, você tem um crédito de 120 perguntas no modo AGENTE, válido por 2 anos. Caso necessite de mais perguntas, pode adquirir créditos adicionais.<br>Veja abaixo os exemplos vivos de como funciona o modo AGENTE.</p>
+        <p>Ao contratar o Smart, você tem um crédito de 120 perguntas no modo AGENTE, válido por 2 anos. Caso necessite de mais perguntas, pode adquirir créditos adicionais no Menu interno do Smart.<br>Veja abaixo os exemplos vivos de como funciona o modo AGENTE.</p>
       </article>
       <article class="ag-card extra">
         <span class="ag-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h7l4 4v14H7z"></path><path d="M14 3v4h4"></path><path d="M10 14l2 2 3.5-4"></path></svg></span>
@@ -814,11 +819,11 @@ a.more,.feat a{font-family:var(--f-display);font-weight:700;font-size:.95rem;col
       <div class="ag-exemplos">
         <p class="ag-ex-titulo">Veja exemplos de perguntas ao modo AGENTE</p>
         <ul>
-          <li><a href="modo-agente.html#tema">“Meu tema está delimitado o suficiente?”</a></li>
-          <li><a href="modo-agente.html#pergunta">“Avalie minha pergunta pelos 7 critérios”</a></li>
+          <li><a href="modo-agente.html#tema">“Como posso definir meu Tema?”</a></li>
+          <li><a href="modo-agente.html#pergunta">“Pergunta: quais os 7 critérios essenciais?”</a></li>
           <li><a href="modo-agente.html#bibliometrica">“Como faço a Análise Bibliométrica?”</a></li>
-          <li><a href="modo-agente.html#objetivo">“Meu objetivo combina com meu método?”</a></li>
-          <li><a href="modo-agente.html#conclusao">“Minha conclusão responde à Pergunta?”</a></li>
+          <li><a href="modo-agente.html#objetivo">“Como definir o Objetivo Geral?”</a></li>
+          <li><a href="modo-agente.html#conclusao">“O que uma conclusão deve conter?”</a></li>
           <li><a href="modo-agente.html#citacao">“Como cito um artigo com 3 autores?”</a></li>
         </ul>
       </div>
@@ -924,11 +929,11 @@ a.more,.feat a{font-family:var(--f-display);font-weight:700;font-size:.95rem;col
     <div class="faq-list">
       <details>
         <summary>Qual a diferença entre os modos PROFESSOR e AGENTE?</summary>
-        <p>No modo PROFESSOR, o Smart conduz: entrega o conteúdo passo a passo e orienta cada etapa da pesquisa e da monografia. No modo AGENTE, você conduz: conversa livremente com a base de conhecimento do Smart, tira dúvidas, pede orientações sobre o seu trabalho e recebe avaliações do que escreveu. Os dois usam a mesma base.</p>
+        <p>No modo PROFESSOR, o Smart conduz: entrega o conteúdo passo a passo e orienta cada etapa da pesquisa e da monografia. No modo AGENTE, você conduz: conversa livremente com a base de conhecimento do Smart, tira dúvidas, pede orientações sobre o seu trabalho e até recebe avaliações para os tópicos Tema, Pergunta, Objetivos e Resumo. Os dois modos usam a mesma base.</p>
       </details>
       <details>
         <summary>O que acontece quando acabam as 120 perguntas?</summary>
-        <p>O modo PROFESSOR continua ilimitado até o fim dos 2 anos. Se quiser continuar conversando com o modo AGENTE, você compra créditos extras quando precisar.</p>
+        <p>O modo PROFESSOR continua ilimitado até o fim dos 2 anos. Se quiser continuar conversando com o modo AGENTE, você compra créditos extras quando precisar, através do menu interno do Smart.</p>
       </details>
       <details>
         <summary>A IA do Smart é o ChatGPT?</summary>
@@ -936,11 +941,11 @@ a.more,.feat a{font-family:var(--f-display);font-weight:700;font-size:.95rem;col
       </details>
       <details>
         <summary>O Smart ou a IA escrevem o TCC por mim?</summary>
-        <p>Não. A IA do Smart explica, orienta e avalia, mas não escreve o TCC por você. O Agente PARECER identifica lacunas e inconsistências e sugere ajustes. A revisão final é sua, e a autoria continua sendo sua.</p>
+        <p>Não. Os modos PROFESSOR (páginas de conteúdos) e AGENTE (Chat de IA do Smart) explicam e orientam como fazer cada parte, mas não escrevem o TCC por você. O Agente PARECER avalia todo seu trabalho, identifica lacunas e inconsistências e sugere ajustes. A revisão final é sua, e a autoria continua sendo sua.</p>
       </details>
       <details>
         <summary>O que é o Agente PARECER? Preciso ser aluno?</summary>
-        <p>É um agente especial que analisa em detalhe o seu projeto de pesquisa ou a sua monografia, inteira ou em partes: normas acadêmicas e consistência metodológica, com lacunas, contradições e sugestões. Custa R$ 39 por parecer e é aberto a qualquer pessoa, aluno ou não.</p>
+        <p>É um agente especial que analisa em detalhe o seu projeto de pesquisa ou a sua monografia, inteira ou em partes: normas acadêmicas e consistência metodológica, com lacunas, contradições e sugestões. Além de avaliar com base no conteúdo do Smart e na inteligência do Claude, o agente verifica se o documento atende às normas disponibilizadas de submissão e avaliação. Custa R$ 39 por parecer e é aberto a qualquer pessoa, aluno ou não.</p>
       </details>
       <details>
         <summary>Para quais níveis de ensino e áreas o Smart é adequado?</summary>
@@ -948,7 +953,7 @@ a.more,.feat a{font-family:var(--f-display);font-weight:700;font-size:.95rem;col
       </details>
       <details>
         <summary>Usar o Smart dispensa o orientador?</summary>
-        <p>Não. O Smart cuida do método, mas o orientador continua importante para as particularidades do aluno, da instituição e do conteúdo teórico. Quando a instituição oferece pouco tempo de orientação, o estudante dedicado consegue avançar com o Smart.</p>
+        <p>Não. O Smart cuida do método, mas o orientador continua essencial para as particularidades do aluno, da instituição e do conteúdo teórico. Quando a instituição oferece pouco tempo de orientação, o estudante dedicado consegue avançar com o Smart.</p>
       </details>
       <details>
         <summary>E se eu não gostar? Há garantia?</summary>
